@@ -1,0 +1,3 @@
+#!/bin/sh
+# Refuses a commit made with an identity that is not allowed or adding the private address.
+exec sh "$(git rev-parse --show-toplevel)/.githooks/check-identity.sh" staged

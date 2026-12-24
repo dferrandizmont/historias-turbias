@@ -1,0 +1,60 @@
+name: Bug report
+description: Something in the app does not work as expected. / Algo en la app no funciona como debería.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Please don't write the solution of any case here: if you need to mention it, write to historiasturbias@mainshai.com.
+        Gracias por avisar. No escribas aquí la solución de ningún caso: si hace falta contarla, escribe a historiasturbias@mainshai.com.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened? / ¿Qué ha pasado?
+      description: What you expected and what the app did instead. / Qué esperabas y qué hizo la app.
+      placeholder: "Example: the timer went back to zero when I opened a hint."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Pasos para repetirlo
+      description: One step per line. / Un paso por línea.
+      placeholder: |
+        1. Open a case and choose Group.
+        2. Start the timer.
+        3. Open the first hint.
+    validations:
+      required: true
+  - type: input
+    id: case
+    attributes:
+      label: Case number / Número del caso
+      description: Only if it happens in a specific case. / Solo si pasa en un caso concreto.
+      placeholder: "16"
+    validations:
+      required: false
+  - type: input
+    id: app-version
+    attributes:
+      label: App version / Versión de la app
+      description: In Settings. / En Ajustes.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and system / Móvil y sistema
+      description: Phone model and Android or iOS version. / Modelo de móvil y versión de Android o iOS.
+      placeholder: "Pixel 8, Android 16"
+    validations:
+      required: true
+  - type: checkboxes
+    id: no-spoilers
+    attributes:
+      label: Before you send it / Antes de enviar
+      options:
+        - label: It gives away no solution and has no personal data. / No cuenta ninguna solución ni lleva datos personales.
+          required: true

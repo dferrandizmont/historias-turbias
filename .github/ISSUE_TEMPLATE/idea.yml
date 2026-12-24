@@ -1,0 +1,40 @@
+name: Idea or suggestion
+description: Something you would like the app to do, or to do differently. / Algo que te gustaría que la app hiciera, o hiciera de otra forma.
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. If it is a new case, send it to historiasturbias@mainshai.com so its solution stays secret.
+        Gracias por la idea. Si es un caso nuevo, mándalo a historiasturbias@mainshai.com para que su solución siga en secreto.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea / La idea
+      description: What you would like and when it would help you. / Qué te gustaría y en qué momento te vendría bien.
+      placeholder: "Example: when we play in a group, let each team have its own question counter."
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How it works today / Cómo funciona ahora
+      description: What you do now, if it applies. / Qué haces ahora, si procede.
+    validations:
+      required: false
+  - type: input
+    id: app-version
+    attributes:
+      label: App version / Versión de la app
+      description: In Settings. / En Ajustes.
+      placeholder: "1.0.0"
+    validations:
+      required: false
+  - type: checkboxes
+    id: no-spoilers
+    attributes:
+      label: Before you send it / Antes de enviar
+      options:
+        - label: It gives away no solution and has no personal data. / No cuenta ninguna solución ni lleva datos personales.
+          required: true
