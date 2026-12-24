@@ -16,6 +16,6 @@ What changes in each version of Shady Stories (Historias Turbias), newest first.
 - Filters by difficulty and tone, cases with no deaths, favorites and unsolved ones.
 - Detective ranks and a streak.
 - A short tutorial you play, and a few easy cases to start with.
-- Light and dark themes, three reading sizes, and sound and vibration you can turn off.
+- Light and dark themes, three reading sizes, separate volumes for effects and background rain, and vibration you can turn off.
 - Scenes described for screen readers.
 - A backup of your progress in a file, to restore it on another phone.
