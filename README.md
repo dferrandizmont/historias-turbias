@@ -62,7 +62,7 @@ Tap a screenshot to enlarge it.
 - **For the narrator.** A question counter, a timer and a cheat sheet with the case's questions and their answers.
 - **Ranks and streaks.** Every solved case lights a window.
 - **Your first time.** A short tutorial you play, and a few easy first cases.
-- **Your own pace.** Light and dark themes that can follow your phone, three reading sizes, and vibration, effects and background rain you can turn off.
+- **Your own pace.** Light and dark themes that can follow your phone, three reading sizes, and music, background rain, effects and vibration you can turn off.
 - **Screen readers.** Scenes are shown lit and described, and a button finds the next thing to look at.
 - **Very dark cases.** One switch hides them.
 - **Backup.** Save your progress to a file and restore it on another phone.

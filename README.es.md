@@ -62,7 +62,7 @@ Pulsa una captura para ampliarla.
 - **Para quien narra.** Contador de preguntas, cronómetro y una chuleta con las preguntas del caso y sus respuestas.
 - **Rango y racha.** Cada caso resuelto enciende una ventana.
 - **La primera vez.** Un tutorial corto que se juega y unos primeros casos fáciles.
-- **A tu gusto.** Tema claro y oscuro, que puede seguir al del móvil, tres tamaños de lectura, y vibración, efectos y lluvia de fondo que se pueden quitar.
+- **A tu gusto.** Tema claro y oscuro, que puede seguir al del móvil, tres tamaños de lectura, y música, lluvia de fondo, efectos y vibración que se pueden quitar.
 - **Lector de pantalla.** Las escenas salen encendidas y descritas, y un botón encuentra lo siguiente que hay que mirar.
 - **Casos muy oscuros.** Se ocultan con un interruptor.
 - **Copia de seguridad.** Guarda tu progreso en un fichero y recupéralo en otro móvil.
