@@ -36,7 +36,7 @@ Muy pronto en Google Play y en la App Store. Todavía no hay fecha. Mientras tan
 <summary>Más capturas</summary>
 
 <p>
-  <a href="docs/readme/es/06-teorias.png"><img src="docs/readme/es/06-teorias.png" width="19%" alt="Cuatro teorías para elegir"></a>
+  <a href="docs/readme/es/06-escribir.png"><img src="docs/readme/es/06-escribir.png" width="19%" alt="Escribir una pregunta y tocar la más parecida"></a>
   <a href="docs/readme/es/07-progreso.png"><img src="docs/readme/es/07-progreso.png" width="19%" alt="Progreso: una ventana encendida por cada caso resuelto"></a>
   <a href="docs/readme/es/08-filtros.png"><img src="docs/readme/es/08-filtros.png" width="19%" alt="Filtros por dificultad y por tono"></a>
 </p>
@@ -48,9 +48,9 @@ Pulsa una captura para ampliarla.
 ## Funciones
 
 - **161 casos.** Todos abiertos desde el primer día, en español y en inglés.
-- **A solas.** Registra la escena con la linterna. Cada cosa que encuentras trae sus preguntas, y la app te las contesta. Haz las que son clave y podrás elegir entre cuatro teorías.
+- **A solas.** Escribe tus preguntas y la app te las contesta, o registra la escena con la linterna: cada cosa que encuentras trae las suyas. Cuantas menos hagas, más estrellas.
 - **En grupo.** Quien tiene el móvil narra y los demás preguntan. La solución está a oscuras y solo la lee quien narra.
-- **«Ya lo sé».** Si crees que lo tienes, es la app la que te pregunta a ti.
+- **«Lo tengo».** Si crees que sabes qué pasó, es la app la que te pregunta a ti. Si aciertas, caso resuelto.
 - **Una escena para cada caso.** Teatro de sombras de papel, a oscuras hasta que la iluminas con el dedo. Al resolver, descubres qué pasó de verdad.
 - **Filtros.** Dificultad, tono, casos sin muertes, favoritos y por resolver.
 

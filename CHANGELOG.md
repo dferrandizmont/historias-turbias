@@ -7,7 +7,7 @@ What changes in each version of Shady Stories (Historias Turbias), newest first.
 1.0.0 will be the first version. It is coming soon to Google Play and the App Store, and this is what it brings:
 
 - 161 cases, all unlocked from the first day, in English and Spanish.
-- Solo play: search the scene with the flashlight, choose what to ask and pick one of four theories.
+- Solo play: type your own questions or find ready-made ones in the scene with the flashlight, and the app answers them.
 - Group play: one person narrates and the rest ask, with a question counter, a timer and the solution kept in the dark.
 - Three hints per case.
 - "I've got it": if you think you know, the app asks you the questions.

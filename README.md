@@ -36,7 +36,7 @@ Coming soon to Google Play and the App Store. There is no date yet. Meanwhile, y
 <summary>More screenshots</summary>
 
 <p>
-  <a href="docs/readme/en/06-teorias.png"><img src="docs/readme/en/06-teorias.png" width="19%" alt="Four theories to choose from"></a>
+  <a href="docs/readme/en/06-escribir.png"><img src="docs/readme/en/06-escribir.png" width="19%" alt="Typing a question and tapping the closest one"></a>
   <a href="docs/readme/en/07-progreso.png"><img src="docs/readme/en/07-progreso.png" width="19%" alt="Progress: one lit window per solved case"></a>
   <a href="docs/readme/en/08-filtros.png"><img src="docs/readme/en/08-filtros.png" width="19%" alt="Filters by difficulty and tone"></a>
 </p>
@@ -48,9 +48,9 @@ Tap a screenshot to enlarge it.
 ## Features
 
 - **161 cases.** All unlocked from day one, in English and Spanish.
-- **On your own.** Search the scene with the flashlight. Each thing you find brings its own questions, and the app answers them. Ask the key ones and you can choose between four theories.
+- **On your own.** Type your questions and the app answers them, or search the scene with the flashlight: each thing you find brings its own. The fewer you ask, the more stars you keep.
 - **In a group.** Whoever holds the phone tells the story and the rest ask. The solution stays in the dark, and only the narrator reads it.
-- **"I've got it".** If you think you know, the app asks you the questions.
+- **"I've got it".** If you think you know what happened, the app asks you the questions. Get them right and the case is solved.
 - **A scene for every case.** Paper shadow theater, in the dark until you light it up with a finger. Solve the case and uncover what really happened.
 - **Filters.** Difficulty, tone, cases with no deaths, favorites and unsolved ones.
 
