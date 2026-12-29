@@ -2,9 +2,9 @@
 
 What changes in each version of Shady Stories (Historias Turbias), newest first.
 
-## Unreleased
+## 1.0.0 · 2026-12-29
 
-1.0.0 will be the first version. It is coming soon to Google Play and the App Store, and this is what it brings:
+First version, on the App Store. Coming soon to Google Play. This is what it brings:
 
 - 161 cases, all unlocked from the first day, in English and Spanish.
 - Solo play: type your own questions or find ready-made ones in the scene with the flashlight, and the app answers them.

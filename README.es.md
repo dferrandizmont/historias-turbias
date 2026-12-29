@@ -17,10 +17,11 @@ Se juega a solas o en grupo. En estos enigmas lo normal es que haga falta alguie
 ## Descargas
 
 <p>
-  <a href="https://historiasturbias.mainshai.com"><img src="https://img.shields.io/badge/Web-historiasturbias.mainshai.com-FF7D6E?style=for-the-badge" alt="Web: historiasturbias.mainshai.com"></a>
+  <a href="https://apps.apple.com/app/id6851756718"><img src="https://img.shields.io/badge/App_Store-Descargar-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Disponible en la App Store"></a>
+  <a href="https://historiasturbias.com"><img src="https://img.shields.io/badge/Web-historiasturbias.com-FF7D6E?style=for-the-badge" alt="Web: historiasturbias.com"></a>
 </p>
 
-Muy pronto en Google Play y en la App Store. Todavía no hay fecha. Mientras tanto, puedes probar un caso en la [web](https://historiasturbias.mainshai.com).
+Disponible para iPhone en la [App Store](https://apps.apple.com/app/id6851756718). Muy pronto en Google Play. También puedes probar un caso en la [web](https://historiasturbias.com).
 
 ## Capturas
 
@@ -48,7 +49,7 @@ Pulsa una captura para ampliarla.
 ## Funciones
 
 - **161 casos.** Todos abiertos desde el primer día, en español y en inglés.
-- **A solas.** Escribe tus preguntas y la app te las contesta, o registra la escena con la linterna: cada cosa que encuentras trae las suyas. Cuantas menos hagas, más estrellas.
+- **A solas.** Escribe tu pregunta, toca la que más se le parezca y la app te contesta, o registra la escena con la linterna: cada cosa que encuentras trae las suyas. Cuantas menos hagas, más estrellas.
 - **En grupo.** Quien tiene el móvil narra y los demás preguntan. La solución está a oscuras y solo la lee quien narra.
 - **«Lo tengo».** Si crees que sabes qué pasó, es la app la que te pregunta a ti. Si aciertas, caso resuelto.
 - **Una escena para cada caso.** Teatro de sombras de papel, a oscuras hasta que la iluminas con el dedo. Al resolver, descubres qué pasó de verdad.
@@ -73,7 +74,7 @@ Pulsa una captura para ampliarla.
 
 Tu progreso y tus ajustes se quedan en tu móvil. La app no tiene cuentas, anuncios ni analítica, no pide permisos y no se conecta a internet. El fichero de copia solo va a donde tú lo guardes.
 
-[Política de privacidad](https://historiasturbias.mainshai.com/privacy/) · Soporte: **historiasturbias@mainshai.com**.
+[Política de privacidad](https://historiasturbias.com/privacy/) · Soporte: **historiasturbias@mainshai.com**.
 
 ## Novedades
 

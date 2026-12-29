@@ -17,10 +17,11 @@ You can play on your own or in a group. Riddles like these usually need someone 
 ## Download
 
 <p>
-  <a href="https://historiasturbias.mainshai.com/en/"><img src="https://img.shields.io/badge/Website-historiasturbias.mainshai.com-FF7D6E?style=for-the-badge" alt="Website: historiasturbias.mainshai.com"></a>
+  <a href="https://apps.apple.com/app/id6851756718"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Available on the App Store"></a>
+  <a href="https://historiasturbias.com/en/"><img src="https://img.shields.io/badge/Website-historiasturbias.com-FF7D6E?style=for-the-badge" alt="Website: historiasturbias.com"></a>
 </p>
 
-Coming soon to Google Play and the App Store. There is no date yet. Meanwhile, you can try one case on the [website](https://historiasturbias.mainshai.com/en/).
+Available for iPhone on the [App Store](https://apps.apple.com/app/id6851756718). Coming soon to Google Play. You can also try one case on the [website](https://historiasturbias.com/en/).
 
 ## Screenshots
 
@@ -48,7 +49,7 @@ Tap a screenshot to enlarge it.
 ## Features
 
 - **161 cases.** All unlocked from day one, in English and Spanish.
-- **On your own.** Type your questions and the app answers them, or search the scene with the flashlight: each thing you find brings its own. The fewer you ask, the more stars you keep.
+- **On your own.** Type your question, tap the closest match and the app answers it, or search the scene with the flashlight: each thing you find brings its own. The fewer you ask, the more stars you keep.
 - **In a group.** Whoever holds the phone tells the story and the rest ask. The solution stays in the dark, and only the narrator reads it.
 - **"I've got it".** If you think you know what happened, the app asks you the questions. Get them right and the case is solved.
 - **A scene for every case.** Paper shadow theater, in the dark until you light it up with a finger. Solve the case and uncover what really happened.
@@ -73,7 +74,7 @@ Tap a screenshot to enlarge it.
 
 Your progress and settings stay on your phone. The app has no accounts, ads or analytics, asks for no permissions and never connects to the internet. The backup file goes only where you choose to save it.
 
-[Privacy policy](https://historiasturbias.mainshai.com/en/privacy/) · Support: **historiasturbias@mainshai.com**.
+[Privacy policy](https://historiasturbias.com/en/privacy/) · Support: **historiasturbias@mainshai.com**.
 
 ## What's new
 
